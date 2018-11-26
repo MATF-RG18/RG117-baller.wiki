@@ -11,6 +11,6 @@
 
 
 #### Trenutno stanje:
-![](https://github.com/MATF-RG18/RG117-baller/blob/master/images/Izvestaj_2.gif)
+![](https://github.com/MATF-RG18/RG117-baller/blob/master/images/izvestaj_2.gif)
 
 
