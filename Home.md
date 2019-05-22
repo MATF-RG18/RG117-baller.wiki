@@ -12,3 +12,5 @@ Welcome to the RG117-baller wiki!
 [Izvestaj 04](https://github.com/MATF-RG18/RG117-baller/wiki/Izvestaj-04)
 
 [Izvestaj 05](https://github.com/MATF-RG18/RG117-baller/wiki/Izvestaj-05)
+
+[Izvestaj 06](https://github.com/MATF-RG18/RG117-baller/wiki/Izvestaj-06)
